@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça o Ateliê Luciana Ferraz e escolha entre bolsas, materiais e cursos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Ateliê Luciana Ferraz</title>
+</head>
+<body>
+    <nav class="navbar" aria-label="Navegação principal">
+        <a class="navbar-brand" href="index.html">Ateliê Luciana Ferraz</a>
+        <ul class="navbar-links">
+            <li>
+                <a href="sacola.html" aria-label="Abrir sacola">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M5 8h14l1 13H4L5 8Z"></path>
+                        <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+                    </svg>
+                </a>
+            </li>
+            <li><button class="auth-trigger" id="auth-open" type="button" data-hide-when-signed-in hidden>Entrar</button></li>
+        </ul>
+    </nav>
+    <main class="landing-page">
+        <section class="landing-intro" aria-labelledby="landing-title">
+            <h1 class="landing-title" id="landing-title">
+                <img src="logo-atelie/logo-atelie.png" alt="Ateliê Luciana Ferraz Crochê">
+            </h1>
+            <div class="landing-image-placeholder" role="img" aria-label="Espaço reservado para a imagem de apresentação">
+                A imagem de apresentação será adicionada aqui
+            </div>
+            <p class="landing-description">A descrição do ateliê será adicionada aqui.</p>
+        </section>
+        <nav class="module-navigation" aria-label="Escolha um módulo">
+            <a class="module-link" href="bolsas.html">Bolsas</a>
+            <a class="module-link" href="materiais.html">Materiais</a>
+            <a class="module-link" href="cursos.html">Cursos</a>
+        </nav>
+    </main>
+    <footer class="site-footer">
+        <div class="site-footer-content">
+            <section class="footer-contact" aria-labelledby="footer-contact-title">
+                <h2 class="footer-contact-title" id="footer-contact-title">Fale conosco</h2>
+                <address class="footer-contact-links">
+                    <a class="footer-contact-link" href="https://wa.me/5561992655120">
+                        <svg class="footer-contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"></path>
+                            <path d="M9 8.5c.3-.4.5-.4.8-.4h.4l.8 1.8-.8.8c.5 1 1.2 1.7 2.2 2.2l.8-.8 1.8.8v.4c0 .3 0 .5-.4.8-.4.3-.9.4-1.4.3-2.5-.6-4.4-2.5-5-5-.1-.5 0-1 .3-1.4Z"></path>
+                        </svg>
+                        <span>+55 (61) 99265-5120</span>
+                    </a>
+                    <a class="footer-contact-link" href="https://www.instagram.com/lucianaferrazcroche/">
+                        <svg class="footer-contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <circle cx="17.5" cy="6.5" r="0.8"></circle>
+                        </svg>
+                        <span>@lucianaferrazcroche</span>
+                    </a>
+                    <a class="footer-contact-link" href="mailto:atelielucianaferraz80@gmail.com">
+                        <svg class="footer-contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                            <path d="m4 7 8 6 8-6"></path>
+                        </svg>
+                        <span>atelielucianaferraz80@gmail.com</span>
+                    </a>
+                </address>
+            </section>
+            <nav class="footer-info" aria-label="Informações da loja">
+                <ul class="footer-info-links">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#duvidas">Dúvidas</a></li>
+                    <li><a href="#como-comprar">Como comprar?</a></li>
+                    <li><a href="#entrega">Entrega</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p class="footer-credit">Design e desenvolvimento por Pedro Ferraz</p>
+    </footer>
+    <dialog class="auth-dialog" id="auth-dialog" aria-labelledby="auth-title">
+        <div class="auth-dialog-header">
+            <h2 class="auth-title" id="auth-title">Entrar</h2>
+            <button class="auth-close" id="auth-close" type="button" aria-label="Fechar janela">&times;</button>
+        </div>
+        <p class="auth-message" id="auth-message" role="status" aria-live="polite" hidden></p>
+        <div class="auth-mode-switch" id="auth-mode-switch" role="group" aria-label="Ação da conta">
+            <button class="auth-mode-button" type="button" data-auth-mode="login" aria-pressed="true">Entrar</button>
+            <button class="auth-mode-button" type="button" data-auth-mode="signup" aria-pressed="false">Criar conta</button>
+        </div>
+        <form class="auth-form" id="auth-form">
+            <label for="auth-email">E-mail</label>
+            <input id="auth-email" name="email" type="email" autocomplete="email" required>
+            <label for="auth-password">Senha</label>
+            <input id="auth-password" name="password" type="password" autocomplete="current-password" minlength="8" required>
+            <p class="auth-hint">Use pelo menos 8 caracteres.</p>
+            <button class="auth-submit" id="auth-submit" type="submit">Entrar</button>
+        </form>
+        <div class="auth-account" id="auth-account" hidden>
+            <p id="auth-user"></p>
+            <button class="auth-signout" id="auth-signout" type="button">Sair da conta</button>
+        </div>
+    </dialog>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="javascript/supabase.js"></script>
+    <script src="javascript/auth.js"></script>
+</body>
+</html>

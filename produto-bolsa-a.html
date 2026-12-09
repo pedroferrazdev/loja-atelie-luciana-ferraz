@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça a Bolsa A do Ateliê Luciana Ferraz">
+    <title>Bolsa A | Ateliê Luciana Ferraz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar" aria-label="Navegação principal">
+        <a class="navbar-brand" href="index.html">Ateliê Luciana Ferraz</a>
+        <form class="navbar-search" data-product-search role="search" aria-label="Pesquisar produtos">
+            <div class="navbar-search-control">
+                <input type="search" data-product-search-input placeholder="Buscar produto..." autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="product-search-results" aria-label="Pesquisar produtos">
+                <button class="navbar-search-button" type="submit" aria-label="Pesquisar">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                        <path d="m16 16 5 5"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="search-suggestions" id="product-search-results" data-product-search-results role="listbox" hidden></div>
+        </form>
+        <ul class="navbar-links">
+            <li>
+                <a href="sacola.html" aria-label="Abrir sacola">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M5 8h14l1 13H4L5 8Z"></path>
+                        <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+                    </svg>
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <section class="product-detail" aria-labelledby="product-detail-name">
+            <a class="product-detail-back" href="bolsas.html#produtos">&larr; Voltar aos produtos</a>
+            <div class="product-detail-content">
+                <img class="product-detail-image" src="fotos-bolsas/foto3.jpg" alt="Bolsa A artesanal de crochê">
+                <div class="product-detail-info">
+                    <h1 class="product-detail-name" id="product-detail-name">Bolsa A</h1>
+                    <fieldset class="product-color-picker" aria-label="Escolha uma cor">
+                        <div class="product-color-options">
+                            <label class="product-color-option">
+                                <input type="radio" name="product-color" value="coral" aria-label="Coral">
+                                <span class="product-color-swatch product-color-coral" aria-hidden="true"></span>
+                            </label>
+                            <label class="product-color-option">
+                                <input type="radio" name="product-color" value="azul" aria-label="Azul">
+                                <span class="product-color-swatch product-color-blue" aria-hidden="true"></span>
+                            </label>
+                            <label class="product-color-option">
+                                <input type="radio" name="product-color" value="verde" aria-label="Verde">
+                                <span class="product-color-swatch product-color-green" aria-hidden="true"></span>
+                            </label>
+                        </div>
+                    </fieldset>
+                    <p class="product-detail-price">R$ 300,00</p>
+                    <button class="cart-add-button" type="button" data-cart-add="bolsa-a">Adicionar à sacola</button>
+                    <details class="product-details-accordion">
+                        <summary>Detalhes do produto</summary>
+                        <div class="product-details-content">
+                            <p class="product-details-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        </div>
+                    </details>
+                    <p class="cart-feedback" data-cart-feedback role="status" aria-live="polite"></p>
+                    <a class="cart-login-link" data-cart-login href="bolsas.html#login" hidden>Entre na sua conta para sincronizar a sacola</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="site-footer-content">
+            <section class="footer-contact" aria-labelledby="footer-contact-title">
+                <h2 class="footer-contact-title" id="footer-contact-title">Fale conosco</h2>
+                <address class="footer-contact-links">
+                    <a class="footer-contact-link" href="https://wa.me/5561992655120">
+                        <svg class="footer-contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"></path>
+                            <path d="M9 8.5c.3-.4.5-.4.8-.4h.4l.8 1.8-.8.8c.5 1 1.2 1.7 2.2 2.2l.8-.8 1.8.8v.4c0 .3 0 .5-.4.8-.4.3-.9.4-1.4.3-2.5-.6-4.4-2.5-5-5-.1-.5 0-1 .3-1.4Z"></path>
+                        </svg>
+                        <span>+55 (61) 99265-5120</span>
+                    </a>
+                    <a class="footer-contact-link" href="https://www.instagram.com/lucianaferrazcroche/">
+                        <svg class="footer-contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <circle cx="17.5" cy="6.5" r="0.8"></circle>
+                        </svg>
+                        <span>@lucianaferrazcroche</span>
+                    </a>
+                    <a class="footer-contact-link" href="mailto:atelielucianaferraz80@gmail.com">
+                        <svg class="footer-contact-icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                            <path d="m4 7 8 6 8-6"></path>
+                        </svg>
+                        <span>atelielucianaferraz80@gmail.com</span>
+                    </a>
+                </address>
+            </section>
+            <nav class="footer-info" aria-label="Informações da loja">
+                <ul class="footer-info-links">
+                    <li><a href="index.html#sobre">Sobre</a></li>
+                    <li><a href="index.html#duvidas">Dúvidas</a></li>
+                    <li><a href="index.html#como-comprar">Como comprar?</a></li>
+                    <li><a href="index.html#entrega">Entrega</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p class="footer-credit">Design e desenvolvimento por Pedro Ferraz</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="javascript/supabase.js"></script>
+    <script src="javascript/cart.js"></script>
+    <script src="javascript/script.js"></script>
+</body>
+</html>
